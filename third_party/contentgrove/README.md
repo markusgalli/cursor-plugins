@@ -16,7 +16,7 @@ Or run `/add-plugin contentgrove` in chat.
 
 - Help me set up contentgrove
 - Which videos brought the most revenue last month?
-- Which links in my video descriptions aren't tracked?
+- Which videos get lots of views but hardly any booked calls?
 
 ## MCP
 
