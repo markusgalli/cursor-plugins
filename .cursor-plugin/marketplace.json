@@ -2771,7 +2771,7 @@
     {
       "name": "contentgrove",
       "source": "third_party/contentgrove",
-      "description": "See which YouTube videos drive sales for your business. Compare them by views, tracked clicks, conversions, and attributed revenue. Review your tracking links and funnels, and see where your audience is and which devices they use."
+      "description": "See which YouTube videos drive sales for your business. Compare them by clicks, booked calls, leads, and revenue. Set up the tracking in chat: add the tracking code to your website, create tracking links, events, and funnels, and find links in your video descriptions that aren't tracked yet."
     },
     {
       "name": "green-room",

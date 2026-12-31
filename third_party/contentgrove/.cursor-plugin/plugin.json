@@ -1,11 +1,11 @@
 {
   "name": "contentgrove",
   "displayName": "contentgrove",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "See which YouTube videos drive sales for your business. Compare them by views, tracked clicks, conversions, and attributed revenue. Review your tracking links and funnels, and see where your audience is and which devices they use.",
+  "description": "See which YouTube videos drive sales for your business. Compare them by clicks, booked calls, leads, and revenue. Set up the tracking in chat: add the tracking code to your website, create tracking links, events, and funnels, and find links in your video descriptions that aren't tracked yet.",
   "author": {
     "name": "Cursor",
     "email": "plugins@cursor.com"
@@ -20,7 +20,13 @@
     "analytics",
     "attribution",
     "marketing",
-    "mcp"
+    "mcp",
+    "youtube analytics",
+    "link tracking",
+    "affiliate links",
+    "conversion tracking",
+    "funnels",
+    "creators"
   ],
   "category": "integrations",
   "tags": [
@@ -29,7 +35,11 @@
     "analytics",
     "attribution",
     "marketing",
-    "mcp"
+    "mcp",
+    "link tracking",
+    "conversion tracking",
+    "creators"
   ],
+  "skills": "./skills/",
   "mcpServers": "./mcp.json"
 }
